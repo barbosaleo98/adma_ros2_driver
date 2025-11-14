@@ -4,6 +4,7 @@
 #include <sys/select.h>
 #include <sys/socket.h>
 #include <sys/types.h>
+#include <cstdint>
 
 #include <rclcpp_components/register_node_macro.hpp>
 
